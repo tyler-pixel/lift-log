@@ -1,0 +1,1 @@
+{"name":"Lift Log","short_name":"Lift Log","start_url":"/lift-log/","display":"standalone","background_color":"#141312","lang":"en","scope":"/lift-log/","description":"Offline logger for gym circuits, pool days and mobility.","theme_color":"#141312","orientation":"portrait","icons":[{"src":"icon.svg","sizes":"any","type":"image/svg+xml","purpose":"any maskable"}]}
